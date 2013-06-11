@@ -1,6 +1,6 @@
 # Protocol
 
-* Move to a more generic container for "generic" message.
+* Move to a more "generic" container message.
  * Message should have a type, a timestamp and a variable length data buffer
 
                              GenericMesssage
