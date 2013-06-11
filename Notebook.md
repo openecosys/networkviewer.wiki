@@ -17,3 +17,8 @@
 
 * Use of Google's brotobuf for message serialization?
 
+* (Avoid?) Confusion between protocol & transport medium.
+
+* Drivers will determine which protocol they support? 
+
+* Bus viewer / module viewer
